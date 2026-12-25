@@ -1,0 +1,14 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "python3 build.py",
+  "outputDirectory": "docs",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/blog.html",
+      "destination": "/blog/",
+      "permanent": false
+    }
+  ]
+}
