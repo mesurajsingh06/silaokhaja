@@ -46,7 +46,7 @@ if(pd){
   pd.addEventListener('change',show);
   $('#less').onclick=()=>{q=Math.max(1,q-1);show()};$('#more').onclick=()=>{q=Math.min(99,q+1);show()};
   pd.addEventListener('submit',e=>{e.preventDefault();add(p,size(),q)});
-  $('#sbtn').onclick=()=>add(p,size(),q);
+  $$('[data-now]').forEach(b=>b.onclick=()=>{const s=size(),l=cart.find(l=>l.p===p&&l.s===s);l?l.q=q:cart.push({p,s,q});draw();location.href=root+'checkout/'});
   $('#pinf').addEventListener('submit',e=>{e.preventDefault();const v=$('#pin').value.trim(),o=$('#pino');
     if(!/^[1-9]\d{5}$/.test(v)){o.textContent='Enter a 6-digit PIN code.';return}
     send(`Hello! Do you deliver ${C[p].name} to PIN code ${v}? What would delivery cost and how long would it take?`,o)});
