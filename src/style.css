@@ -44,7 +44,7 @@ input,select,textarea{border:1.5px solid #b98a9c;border-radius:9px;min-height:48
 .pd{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,5vw,72px);align-items:start;padding-block:20px 60px}.pd>img{border-radius:18px;width:100%;position:sticky;top:96px}
 .pd h1{font-size:clamp(34px,4.2vw,52px);margin-bottom:4px}.price{font-size:30px;font-weight:600;margin:14px 0}.price small{font-size:15px;font-weight:400;color:var(--mute)}
 fieldset{border:0;padding:0;margin:0 0 20px}legend{font-weight:600;padding:0;margin-bottom:8px}.opts{display:flex;gap:10px;flex-wrap:wrap}.opts label{position:relative}.opts input{position:absolute;opacity:0;inset:0;min-height:0}.opts span{display:block;border:1.5px solid #b98a9c;border-radius:10px;padding:10px 18px;font-weight:500;cursor:pointer}.opts :checked+span{background:var(--ink);border-color:var(--ink);color:#fff}.opts :focus-visible+span{outline:3px solid #1264d8;outline-offset:2px}
-.row{display:flex;gap:12px;flex-wrap:wrap}.row .btn{flex:1 1 180px}
+.row{display:flex;gap:12px;flex-wrap:wrap}.row .btn{flex:1 1 150px}
 .qty{display:inline-flex;border:1.5px solid #b98a9c;border-radius:10px;overflow:hidden;align-items:center}.qty button{border:0;background:none;width:44px;height:46px;font-size:22px}.qty button:hover{background:var(--blush)}.qty output{min-width:28px;text-align:center;font-weight:600}
 .pin{margin:26px 0;padding:18px;background:var(--pale);border-radius:12px}.pin form{display:flex;gap:10px}.pin label{font-weight:600;display:block;margin-bottom:6px}.pin p{margin:10px 0 0}
 .sticky{display:none}
